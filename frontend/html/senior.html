@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Senior Citizen Rights | Know Your Rights</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Segoe UI",system-ui,sans-serif}
+body{background:#f9fafb;color:#111827;line-height:1.65}
+
+.navbar{
+position:sticky;top:0;z-index:1000;
+display:flex;justify-content:space-between;align-items:center;
+padding:16px 10%;background:#fff;border-bottom:1px solid #e5e7eb;
+transition:box-shadow .3s ease
+}
+.navbar.scrolled{box-shadow:0 10px 25px rgba(0,0,0,.08)}
+.logo{font-size:20px;font-weight:600;color:#4f46e5}
+.nav-links{list-style:none;display:flex;gap:28px}
+.nav-links a{text-decoration:none;color:#111827;font-size:15px;font-weight:500;position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:2px;background:#4f46e5;transition:.3s}
+.nav-links a:hover::after{width:100%}
+
+.rights-hero{
+padding:80px 10% 60px;
+background:radial-gradient(circle at top left,#eef2ff,transparent 60%),#fff
+}
+.rights-hero h1{font-size:42px;margin-bottom:14px}
+.rights-hero p{max-width:720px;font-size:17px;color:#4b5563}
+
+.rights-content{padding:60px 10%}
+.rights-box{
+background:#fff;border:1px solid #e5e7eb;border-radius:18px;
+padding:32px;margin-bottom:32px;
+box-shadow:0 15px 35px rgba(0,0,0,.05);
+opacity:0;transform:translateY(24px)
+}
+.rights-box h2{font-size:22px;margin-bottom:14px}
+.rights-box p{font-size:15.5px;color:#374151}
+
+.rights-list{padding-left:18px}
+.rights-list li{margin-bottom:10px;font-size:15px}
+
+.rights-image{
+width:100%;max-width:520px;display:block;margin:20px auto;
+border-radius:16px;box-shadow:0 20px 40px rgba(0,0,0,.15)
+}
+
+.example{
+padding:16px 18px;background:#f9fafb;
+border-left:4px solid #6366f1;border-radius:10px;margin-bottom:18px
+}
+.example h4{font-size:16px;margin-bottom:6px}
+
+.past-cases{
+padding:70px 10%;
+background:radial-gradient(circle at bottom right,#fdf2f8,transparent 60%),#fff
+}
+.past-cases h2{font-size:32px;margin-bottom:40px}
+.cases-grid{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px
+}
+.case-card{
+background:#fff;padding:28px;border-radius:18px;border:1px solid #e5e7eb;
+box-shadow:0 20px 45px rgba(0,0,0,.07);
+opacity:0;transform:translateY(24px);
+transition:.35s
+}
+.case-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px rgba(0,0,0,.12)}
+.case-card h3{font-size:18px;margin-bottom:10px}
+.case-card p{font-size:14.5px;color:#4b5563}
+
+@media(max-width:768px){
+.navbar{padding:14px 6%}
+.rights-hero h1{font-size:34px}
+.rights-content,.past-cases{padding:50px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">🛡 Know Your Rights</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="#past-cases">Past Cases</a></li>
+</ul>
+</nav>
+
+<section class="rights-hero">
+<h1>Senior Citizen Rights</h1>
+<p>Legal protections ensuring dignity, care, maintenance, and security for senior citizens.</p>
+</section>
+
+<section class="rights-content">
+
+<div class="rights-box">
+<h2>What Are Senior Citizen Rights?</h2>
+<img src="https://drive.google.com/uc?export=view&id=IMAGE_ID_1" class="rights-image">
+<p>Senior citizen rights protect elderly individuals from neglect, abuse, and ensure maintenance and healthcare.</p>
+</div>
+
+<div class="rights-box">
+<h2>Important Legal Articles & Sections</h2>
+<ul class="rights-list">
+<li><strong>Maintenance & Welfare Act, 2007</strong> – Maintenance from children</li>
+<li><strong>Section 4</strong> – Right to claim maintenance</li>
+<li><strong>Section 23</strong> – Property transfer can be revoked</li>
+<li><strong>Article 21</strong> – Right to life and dignity</li>
+</ul>
+</div>
+
+<div class="rights-box">
+<h2>Real-Time Examples</h2>
+
+<div class="example">
+<h4>Neglect by Children</h4>
+<img src="https://drive.google.com/uc?export=view&id=IMAGE_ID_2" class="rights-image">
+<p>Parents can approach tribunals for maintenance if neglected.</p>
+</div>
+
+<div class="example">
+<h4>Property Abuse</h4>
+<img src="https://drive.google.com/uc?export=view&id=IMAGE_ID_3" class="rights-image">
+<p>Property transfers can be cancelled if care is not provided.</p>
+</div>
+
+<div class="example">
+<h4>Elder Abuse</h4>
+<img src="https://drive.google.com/uc?export=view&id=IMAGE_ID_4" class="rights-image">
+<p>Physical or mental abuse of elders is punishable.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="past-cases" id="past-cases">
+<h2>Past Landmark Cases</h2>
+
+<div class="cases-grid">
+<div class="case-card">
+<h3>Urmila Dixit v. Sunil Dixit (2025)</h3>
+<p>Reaffirmed the right of seniors to reclaim gifted property.</p>
+</div>
+<div class="case-card">
+<h3>Sunny Paul v. State NCT of Delhi (2017)</h3>
+<p>Senior citizens can evict abusive children.</p>
+</div>
+<div class="case-card">
+<h3>Tribunal Decisions under MWPSC Act</h3>
+<p>Ensured speedy maintenance to elderly parents.</p>
+</div>
+</div>
+</section>
+
+<script>
+const items=document.querySelectorAll(".rights-box,.case-card");
+const io=new IntersectionObserver(e=>{
+e.forEach(x=>{
+if(x.isIntersecting){
+x.target.animate(
+[{opacity:0,transform:"translateY(24px)"},{opacity:1,transform:"translateY(0)"}],
+{duration:650,easing:"cubic-bezier(0.22,1,0.36,1)",fill:"forwards"}
+);
+io.unobserve(x.target);
+}
+});
+},{threshold:.15});
+items.forEach(i=>io.observe(i));
+
+const nav=document.querySelector(".navbar");
+window.addEventListener("scroll",()=>nav.classList.toggle("scrolled",scrollY>10));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "women-rights",
+    "article": "Article 1",
+    "title": "Women Rights",
+    "description": "Safety, equality, and dignity protections including workplace protection and domestic violence support.",
+    "keywords": ["women","domestic","harassment","workplace","safety"],
+    "page": "../html/women.html"
+  },
+  {
+    "id": "cyber-rights",
+    "article": "Article 2",
+    "title": "Cyber & Digital Rights",
+    "description": "Online safety, privacy protection, cyberbullying resources and identity theft guidance.",
+    "keywords": ["cyber","online","privacy","fraud","identity"],
+    "page": "../html/cyber.html"
+  },
+  {
+    "id": "consumer-rights",
+    "article": "Article 3",
+    "title": "Consumer Rights",
+    "description": "Marketplace fairness, refunds, warranty and product safety guidance.",
+    "keywords": ["consumer","refund","warranty","ads","product"],
+    "page": "../html/consumer.html"
+  },
+  {
+    "id": "employment-rights",
+    "article": "Article 4",
+    "title": "Employment & Labor Rights",
+    "description": "Worker protections: minimum wages, working hours, workplace safety and leave rights.",
+    "keywords": ["employment","labor","wages","leave","safety"],
+    "page": "../html/employment.html"
+  },
+  {
+    "id": "education-rights",
+    "article": "Article 5",
+    "title": "Education & Student Rights",
+    "description": "Academic fairness and access including anti-ragging, scholarships and grievance redressal.",
+    "keywords": ["education","student","ragging","scholarship","exam"],
+    "page": "../html/education.html"
+  },
+  {
+    "id": "child-rights",
+    "article": "Article 6",
+    "title": "Child Protection Rights",
+    "description": "Child welfare and safety including protection from abuse, child labor prohibition and juvenile justice.",
+    "keywords": ["child","abuse","labor","minor","protection"],
+    "page": "../html/child.html"
+  },
+  {
+    "id": "senior-rights",
+    "article": "Article 7",
+    "title": "Senior Citizen Rights",
+    "description": "Elder protection and care including maintenance support, healthcare and property protection.",
+    "keywords": ["senior","elderly","aged","pension","healthcare"],
+    "page": "../html/senior.html"
+  },
+  {
+    "id": "constitutional-rights",
+    "article": "Article 8",
+    "title": "Constitutional & Legal Rights",
+    "description": "Fundamental citizen protections including arrest rights, legal representation and freedom of speech.",
+    "keywords": ["constitution","arrest","detention","legal","freedom"],
+    "page": "../html/constitutional.html"
+  },
+  {
+    "id": "digital-governance-rights",
+    "article": "Article 9",
+    "title": "Digital Governance & Civic Rights",
+    "description": "Citizen-government interaction including RTI filing, public grievances and voting rights.",
+    "keywords": ["governance","rti","voting","complaint","civic"],
+    "page": "../html/digital.html"
+  },
+  {
+    "id": "environmental-rights",
+    "article": "Article 10",
+    "title": "Environmental Rights",
+    "description": "Clean and safe surroundings including pollution complaints and environmental protection.",
+    "keywords": ["environment","pollution","pollution","health","nature"],
+    "page": "../html/environmental.html"
+  },
+  {
+    "id": "housing-rights",
+    "article": "Article 11",
+    "title": "Housing & Property Rights",
+    "description": "Shelter and ownership protection including tenant rights and eviction protection.",
+    "keywords": ["housing","property","tenant","eviction","land"],
+    "page": "../html/housing.html"
+  },
+  {
+    "id": "healthcare-rights",
+    "article": "Article 12",
+    "title": "Healthcare Rights",
+    "description": "Medical access and patient rights including emergency treatment and medical negligence claims.",
+    "keywords": ["healthcare","medical","treatment","doctor","patient"],
+    "page": "../html/healthcare.html"
+  },
+  {
+    "id": "financial-rights",
+    "article": "Article 13",
+    "title": "Financial & Banking Rights",
+    "description": "Money protection and transparency including fraud protection and loan fairness.",
+    "keywords": ["banking","fraud","loan","financial","transaction"],
+    "page": "../html/financial.html"
+  },
+  {
+    "id": "transportation-rights",
+    "article": "Article 14",
+    "title": "Transportation & Travel Rights",
+    "description": "Safe travel and passenger protection including ticket refunds and service complaints.",
+    "keywords": ["transport","travel","passenger","ticket","service"],
+    "page": "../html/transportation.html"
+  },
+  {
+    "id": "human-rights",
+    "article": "Article 15",
+    "title": "Human Rights",
+    "description": "Fundamental dignity and equality including equality before law and anti-discrimination.",
+    "keywords": ["human","equality","discrimination","dignity","justice"],
+    "page": "../html/human.html"
+  },
+  {
+    "id": "emergency-help",
+    "article": "Article 16",
+    "title": "Emergency Help",
+    "description": "Immediate assistance and helplines for police, women safety, ambulance and disaster assistance.",
+    "keywords": ["emergency","police","ambulance","helpline","crisis"],
+    "page": "../html/emergency.html"
+  }
+]

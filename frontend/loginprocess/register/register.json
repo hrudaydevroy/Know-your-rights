@@ -1,0 +1,74 @@
+{
+  "user": [
+    {
+      "id": "382e",
+      "username": "roy",
+      "email": "hrudaykalluri@gmail.com",
+      "password": "123654"
+    }
+  ],
+
+  "rights": [
+    {
+      "id": 1,
+      "title": "Women Rights",
+      "keywords": [
+        "women harassment",
+        "posh act",
+        "sexual harassment",
+        "domestic violence"
+      ],
+      "description": "Safety, equality and dignity of women",
+      "page": "women-rights.html"
+    },
+    {
+      "id": 2,
+      "title": "Cyber & Digital Rights",
+      "keywords": [
+        "upi fraud",
+        "online scam",
+        "cyber crime",
+        "hacking"
+      ],
+      "description": "Online safety and digital protection",
+      "page": "cyber-rights.html"
+    },
+    {
+      "id": 3,
+      "title": "Consumer Rights",
+      "keywords": [
+        "refund",
+        "defective product",
+        "fake ads"
+      ],
+      "description": "Marketplace fairness and protection",
+      "page": "consumer-rights.html"
+    },
+    {
+      "id": 4,
+      "title": "Emergency Help",
+      "keywords": [
+        "accident",
+        "ambulance",
+        "police",
+        "112"
+      ],
+      "description": "Immediate emergency assistance",
+      "page": "#emergency"
+    },
+    {
+  "id": 21,
+  "title": "Article 21 – Right to Life",
+  "keywords": [
+    "article 21",
+    "right to life",
+    "personal liberty",
+    "police torture",
+    "illegal detention"
+  ],
+  "description": "Protection of life and personal liberty",
+  "page": "article-21.html"
+}
+
+  ]
+}

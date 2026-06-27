@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Know Your Rights</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="logo" data-i18n-key="logo">🛡 Know Your Rights</div>
+      <ul class="nav-links">
+        <li><a href="#categories" data-i18n-key="nav_categories">Categories</a></li>
+        <li><a href="#emergency" data-i18n-key="nav_emergency">Emergency Help</a></li>
+        <li><a href="#about" data-i18n-key="nav_about">About</a></li>
+        <li class="lang-item">
+          <select id="languageSelect" aria-label="Language selector">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी</option>
+            <option value="te">తెలుగు</option>
+          </select>
+        </li>
+        <li>
+          <button class="nav-btn">
+            <a href="../loginprocess/login/login.html" data-i18n-key="nav_login">Login</a>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <span class="badge" data-i18n-key="hero_badge">Empowering Citizens Since 2024</span>
+      <h1 data-i18n-key="hero_h1">Know Your Rights,<br />Protect Your Future</h1>
+      <p data-i18n-key="hero_p">A comprehensive platform providing citizens with essential information
+        about legal protections, rights, and emergency resources.</p>
+
+      <div class="hero-buttons">
+        <button class="primary-btn" data-i18n-key="explore_btn">Explore Rights</button>
+        <button class="secondary-btn" data-i18n-key="emergency_btn">Emergency Help</button>
+      </div>
+
+      <div class="stats">
+        <div>
+          <h2>16</h2>
+          <span data-i18n-key="stats_domains">Rights Domains</span>
+        </div>
+        <div>
+          <h2>100+</h2>
+          <span data-i18n-key="stats_covered">Rights Covered</span>
+        </div>
+        <div>
+          <h2>24/7</h2>
+          <span data-i18n-key="stats_resources">Resources</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+      <div class="search-wrap">
+        <input id="searchInput" type="text" data-i18n-placeholder="search_placeholder" placeholder="Search for rights, protections, helplines, or legal information..." />
+        <button id="searchBtn" data-i18n-key="search_btn" style="min-width: 100px; flex-shrink: 0;">Search</button>
+        <button id="aiBtn" data-i18n-key="ai_btn" style="min-width: 100px; flex-shrink: 0;">AI Assist</button>
+        <div id="searchResults"></div>
+      </div>
+    </section>
+
+    <!-- EMERGENCY -->
+    <section class="emergency-section">
+      <div class="emergency-header">
+        <div class="emergency-icon">❗</div>
+        <h2 data-i18n-key="emergency_title">Emergency Help</h2>
+        <p data-i18n-key="emergency_sub">Quick access to emergency services and helplines</p>
+      </div>
+
+      <div class="emergency-box">
+        <div class="emergency-grid">
+          <div class="emergency-card">
+            <div class="call-icon">📞</div>
+            <div>
+              <h4 data-i18n-key="em_card_police">Police emergency</h4>
+              <span data-i18n-key="em_card_available">Available 24/7</span>
+            </div>
+          </div>
+
+          <div class="emergency-card">
+            <div class="call-icon">📞</div>
+            <div>
+              <h4 data-i18n-key="em_card_women">Women helpline</h4>
+              <span data-i18n-key="em_card_available2">Available 24/7</span>
+            </div>
+          </div>
+
+          <div class="emergency-card">
+            <div class="call-icon">📞</div>
+            <div>
+              <h4 data-i18n-key="em_card_cyber">Cybercrime helpline</h4>
+              <span data-i18n-key="em_card_available3">Available 24/7</span>
+            </div>
+          </div>
+
+          <div class="emergency-card">
+            <div class="call-icon">📞</div>
+            <div>
+              <h4 data-i18n-key="em_card_ambulance">Ambulance services</h4>
+              <span data-i18n-key="em_card_available4">Available 24/7</span>
+            </div>
+          </div>
+
+          <div class="emergency-card">
+            <div class="call-icon">📞</div>
+            <div>
+              <h4 data-i18n-key="em_card_disaster">Disaster assistance</h4>
+              <span data-i18n-key="em_card_available5">Available 24/7</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED RIGHTS -->
+    <section class="featured-rights">
+      <h2 data-i18n-key="featured_rights">Featured Rights</h2>
+      <p class="subtitle" data-i18n-key="featured_subtitle">Most commonly accessed rights and protections</p>
+
+      <div class="featured-grid">
+        <div class="featured-card purple">
+          <span class="dot"></span>
+          <h3 data-i18n-key="featured_1_title">Women Rights</h3>
+          <p data-i18n-key="featured_1_desc">Safety, equality, and dignity protections</p>
+          <a href="womenrights.html" data-i18n-key="featured_1_link">Learn more →</a>
+        </div>
+
+        <div class="featured-card blue">
+          <span class="dot"></span>
+          <h3 data-i18n-key="featured_2_title">Cyber & Digital Rights</h3>
+          <p data-i18n-key="featured_2_desc">Online safety and digital protection</p>
+          <a href="#" data-i18n-key="featured_2_link">Learn more →</a>
+        </div>
+
+        <div class="featured-card orange">
+          <span class="dot"></span>
+          <h3 data-i18n-key="featured_3_title">Consumer Rights</h3>
+          <p data-i18n-key="featured_3_desc">Marketplace fairness and protection</p>
+          <a href="#" data-i18n-key="featured_3_link">Learn more →</a>
+        </div>
+
+        <div class="featured-card yellow">
+          <span class="dot"></span>
+          <h3 data-i18n-key="featured_4_title">Employment & Labor Rights</h3>
+          <p data-i18n-key="featured_4_desc">Worker protection and fair treatment</p>
+          <a href="#" data-i18n-key="featured_4_link">Learn more →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL CATEGORIES -->
+
+    <section class="all-rights">
+      <h2 data-i18n-key="all_rights">All Rights Categories</h2>
+      <p class="subtitle" data-i18n-key="all_rights_sub">Comprehensive coverage across all domains of citizen rights</p>
+
+      <div class="rights-grid">
+        <a href="women.html" class="rights-card violet">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_1_title">Women Rights</h3>
+          <p class="desc" data-i18n-key="rights_1_desc">Safety, equality, and dignity protections</p>
+          <ul>
+            <li data-i18n-key="rights_1_li1">Workplace protection</li>
+            <li data-i18n-key="rights_1_li2">Domestic violence</li>
+            <li data-i18n-key="rights_1_li3">Sexual harassment</li>
+            <li data-i18n-key="rights_1_li4">Marriage/divorce rights</li>
+          </ul>
+        </a>
+
+        <a href="cyber.html" class="rights-card blue">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_2_title">Cyber & Digital Rights</h3>
+          <p class="desc" data-i18n-key="rights_2_desc">Online safety and digital protection</p>
+          <ul>
+            <li data-i18n-key="rights_2_li1">Online fraud/scams</li>
+            <li data-i18n-key="rights_2_li2">Privacy protection</li>
+            <li data-i18n-key="rights_2_li3">Cyberbullying</li>
+            <li data-i18n-key="rights_2_li4">Identity theft</li>
+          </ul>
+        </a>
+
+        <a href="constitutional.html" class="rights-card green">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_3_title">Constitutional & Legal Rights</h3>
+          <p class="desc" data-i18n-key="rights_3_desc">Fundamental citizen protections</p>
+          <ul>
+            <li data-i18n-key="rights_3_li1">Arrest & detention</li>
+            <li data-i18n-key="rights_3_li2">Legal representation</li>
+            <li data-i18n-key="rights_3_li3">Freedom of speech</li>
+            <li data-i18n-key="rights_3_li4">RTI rights</li>
+          </ul>
+        </a>
+
+        <a href="consumer.html" class="rights-card orange">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_4_title">Consumer Rights</h3>
+          <p class="desc" data-i18n-key="rights_4_desc">Marketplace fairness and protection</p>
+          <ul>
+            <li data-i18n-key="rights_4_li1">Refund / replacement</li>
+            <li data-i18n-key="rights_4_li2">Warranty claims</li>
+            <li data-i18n-key="rights_4_li3">Misleading ads</li>
+            <li data-i18n-key="rights_4_li4">Product safety</li>
+          </ul>
+        </a>
+
+        <a href="employment.html" class="rights-card yellow">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_5_title">Employment & Labor Rights</h3>
+          <p class="desc" data-i18n-key="rights_5_desc">Worker protection and fair treatment</p>
+          <ul>
+            <li data-i18n-key="rights_5_li1">Minimum wages</li>
+            <li data-i18n-key="rights_5_li2">Working hours</li>
+            <li data-i18n-key="rights_5_li3">Workplace safety</li>
+            <li data-i18n-key="rights_5_li4">Leave rights</li>
+          </ul>
+        </a>
+
+        <a href="education.html" class="rights-card violet">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_6_title">Education & Student Rights</h3>
+          <p class="desc" data-i18n-key="rights_6_desc">Academic fairness and access</p>
+          <ul>
+            <li data-i18n-key="rights_6_li1">Anti-ragging</li>
+            <li data-i18n-key="rights_6_li2">Scholarships</li>
+            <li data-i18n-key="rights_6_li3">Fair evaluation</li>
+            <li data-i18n-key="rights_6_li4">Grievance redressal</li>
+          </ul>
+        </a>
+
+        <a href="child.html" class="rights-card dark">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_7_title">Child Protection Rights</h3>
+          <p class="desc" data-i18n-key="rights_7_desc">Child welfare and safety</p>
+          <ul>
+            <li data-i18n-key="rights_7_li1">Protection from abuse</li>
+            <li data-i18n-key="rights_7_li2">Child labor prohibition</li>
+            <li data-i18n-key="rights_7_li3">Education rights</li>
+            <li data-i18n-key="rights_7_li4">Juvenile justice</li>
+          </ul>
+        </a>
+
+        <a href="senior.html" class="rights-card light">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_8_title">Senior Citizen Rights</h3>
+          <p class="desc" data-i18n-key="rights_8_desc">Elder protection and care</p>
+          <ul>
+            <li data-i18n-key="rights_8_li1">Maintenance support</li>
+            <li data-i18n-key="rights_8_li2">Healthcare access</li>
+            <li data-i18n-key="rights_8_li3">Property protection</li>
+          </ul>
+        </a>
+
+        <a href="digital.html" class="rights-card teal">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_9_title">Digital Governance & Civic Rights</h3>
+          <p class="desc" data-i18n-key="rights_9_desc">Citizen–government interaction</p>
+          <ul>
+            <li data-i18n-key="rights_9_li1">RTI filing</li>
+            <li data-i18n-key="rights_9_li2">Public grievance</li>
+            <li data-i18n-key="rights_9_li3">Online services</li>
+            <li data-i18n-key="rights_9_li4">Voting rights</li>
+          </ul>
+        </a>
+
+        <a href="environmental.html" class="rights-card emerald">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_10_title">Environmental Rights</h3>
+          <p class="desc" data-i18n-key="rights_10_desc">Clean and safe surroundings</p>
+          <ul>
+            <li data-i18n-key="rights_10_li1">Pollution complaints</li>
+            <li data-i18n-key="rights_10_li2">Public health hazards</li>
+            <li data-i18n-key="rights_10_li3">Environmental protection</li>
+          </ul>
+        </a>
+
+        <a href="housing.html" class="rights-card coral">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_11_title">Housing & Property Rights</h3>
+          <p class="desc" data-i18n-key="rights_11_desc">Shelter and ownership protection</p>
+          <ul>
+            <li data-i18n-key="rights_11_li1">Tenant rights</li>
+            <li data-i18n-key="rights_11_li2">Eviction protection</li>
+            <li data-i18n-key="rights_11_li3">Land disputes</li>
+          </ul>
+        </a>
+
+        <a href="healthcare.html" class="rights-card sky">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_12_title">Healthcare Rights</h3>
+          <p class="desc" data-i18n-key="rights_12_desc">Medical access and patient rights</p>
+          <ul>
+            <li data-i18n-key="rights_12_li1">Emergency treatment</li>
+            <li data-i18n-key="rights_12_li2">Patient consent</li>
+            <li data-i18n-key="rights_12_li3">Medical negligence</li>
+          </ul>
+        </a>
+
+        <a href="financial.html" class="rights-card red">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_13_title">Financial & Banking Rights</h3>
+          <p class="desc" data-i18n-key="rights_13_desc">Money protection and transparency</p>
+          <ul>
+            <li data-i18n-key="rights_13_li1">Fraud protection</li>
+            <li data-i18n-key="rights_13_li2">Bank transparency</li>
+            <li data-i18n-key="rights_13_li3">Loan fairness</li>
+          </ul>
+        </a>
+
+        <a href="transportation.html" class="rights-card indigo">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_14_title">Transportation & Travel Rights</h3>
+          <p class="desc" data-i18n-key="rights_14_desc">Safe travel and passenger protection</p>
+          <ul>
+            <li data-i18n-key="rights_14_li1">Passenger safety</li>
+            <li data-i18n-key="rights_14_li2">Ticket refunds</li>
+            <li data-i18n-key="rights_14_li3">Service complaints</li>
+          </ul>
+        </a>
+
+        <a href="human.html" class="rights-card rose">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_15_title">Human Rights</h3>
+          <p class="desc" data-i18n-key="rights_15_desc">Fundamental dignity and equality</p>
+          <ul>
+            <li data-i18n-key="rights_15_li1">Equality before law</li>
+            <li data-i18n-key="rights_15_li2">Freedom protections</li>
+            <li data-i18n-key="rights_15_li3">Anti-discrimination</li>
+          </ul>
+        </a>
+
+        <a href="emergency.html" class="rights-card emergency">
+          <div class="icon"></div>
+          <h3 data-i18n-key="rights_16_title">Emergency Help</h3>
+          <p class="desc" data-i18n-key="rights_16_desc">Immediate assistance and helplines</p>
+          <ul>
+            <li data-i18n-key="rights_16_li1">Police emergency</li>
+            <li data-i18n-key="rights_16_li2">Women helpline</li>
+            <li data-i18n-key="rights_16_li3">Ambulance services</li>
+          </ul>
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-platform">
+      <h2 data-i18n-key="about_title">About This Platform</h2>
+
+      <p class="about-desc" data-i18n-key="about_desc">
+        Know Your Rights is a comprehensive digital platform designed to empower
+        citizens with essential knowledge about their legal protections, rights,
+        and available resources.
+      </p>
+
+      <div class="about-features">
+        <div class="about-card">
+          <div class="about-icon">📱</div>
+          <h3 data-i18n-key="about_feat_1_title">Comprehensive Coverage</h3>
+          <p data-i18n-key="about_feat_1_desc">Information across 16 different domains covering all aspects of citizen rights</p>
+        </div>
+
+        <div class="about-card">
+          <div class="about-icon">🛡️</div>
+          <h3 data-i18n-key="about_feat_2_title">Legal Protection</h3>
+          <p data-i18n-key="about_feat_2_desc">Clear guidance on constitutional and legal protections available to every citizen</p>
+        </div>
+
+        <div class="about-card">
+          <div class="about-icon">⚖️</div>
+          <h3 data-i18n-key="about_feat_3_title">Easy Access</h3>
+          <p data-i18n-key="about_feat_3_desc">Simple, searchable interface to quickly find the information you need</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- LEFT BRAND -->
+        <div class="footer-brand">
+          <div class="brand-header">
+            <div class="brand-icon">🛡️</div>
+            <h3 data-i18n-key="about_feat_3_title">Know Your Rights</h3>
+          </div>
+          <p data-i18n-key="about_feat_3_desc">
+            Empowering citizens with essential knowledge about legal
+            protections, rights, and available resources.
+          </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+          <h4 data-i18n-key="footer_quick">Quick Links</h4>
+          <ul>
+            <li data-i18n-key="footer_link_all">All Categories</li>
+            <li data-i18n-key="footer_link_emergency">Emergency Help</li>
+            <li data-i18n-key="footer_link_about">About Us</li>
+          </ul>
+        </div>
+
+        <!-- IMPORTANT -->
+        <div class="footer-links">
+          <h4 data-i18n-key="footer_important">Important</h4>
+          <ul>
+            <li data-i18n-key="footer_privacy">Privacy Policy</li>
+            <li data-i18n-key="footer_terms">Terms of Service</li>
+            <li data-i18n-key="footer_disclaimer">Disclaimer</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <!--footer-->
+    <div class="footer-bottom">
+      <p>
+        This platform provides general information about citizen rights and
+        legal protections. For legal advice specific to your situation, please
+        consult a qualified attorney.
+      </p>
+      <p class="copyright">© 2026 Know Your Rights. All rights reserved.</p>
+    </div>
+    <script src="../js/script.js"></script>
+  </body>
+</html>

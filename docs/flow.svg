@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450">
+  <style>
+    .bg { fill: #030712; }
+    .box { fill: #111827; stroke: #334155; stroke-width: 2; rx: 18; }
+    .text { fill: #f8fafc; font-family: Inter, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; }
+    .label { font-size: 14px; }
+    .arrow { fill: none; stroke: #38bdf8; stroke-width: 4; marker-end: url(#arrow); }
+  </style>
+  <rect width="900" height="450" class="bg" rx="24" />
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#38bdf8" />
+    </marker>
+  </defs>
+  <rect x="90" y="70" width="220" height="120" class="box" />
+  <text x="110" y="105" class="text title">User Browser</text>
+  <text x="110" y="130" class="text label">Enters query / clicks AI</text>
+  <text x="110" y="150" class="text label">Triggers search flow</text>
+  <rect x="340" y="70" width="220" height="120" class="box" />
+  <text x="360" y="105" class="text title">Frontend JS</text>
+  <text x="360" y="130" class="text label">Load local rights dataset</text>
+  <text x="360" y="150" class="text label">Compute match scores</text>
+  <rect x="590" y="70" width="220" height="120" class="box" />
+  <text x="610" y="105" class="text title">Search Results</text>
+  <text x="610" y="130" class="text label">Show top matches instantly</text>
+  <text x="610" y="150" class="text label">Display relevant content</text>
+  <path d="M310 130 L340 130" class="arrow" />
+  <path d="M560 130 L590 130" class="arrow" />
+  <rect x="340" y="240" width="220" height="120" class="box" />
+  <text x="360" y="275" class="text title">AI Assist Trigger</text>
+  <text x="360" y="300" class="text label">Collect context from search</text>
+  <text x="360" y="320" class="text label">Send prompt to backend</text>
+  <rect x="590" y="240" width="220" height="120" class="box" />
+  <text x="610" y="275" class="text title">Backend AI Proxy</text>
+  <text x="610" y="300" class="text label">POST /ai → OpenAI</text>
+  <text x="610" y="320" class="text label">Return GDPR-friendly answer</text>
+  <path d="M450 280 L590 280" class="arrow" />
+  <path d="M470 330 L490 330" class="arrow" marker-end="url(#arrow)" />
+  <path d="M450 330 L590 330" class="arrow" />
+  <rect x="90" y="240" width="220" height="120" class="box" />
+  <text x="110" y="275" class="text title">Local Data</text>
+  <text x="110" y="300" class="text label">frontend/data/rights.json</text>
+  <text x="110" y="320" class="text label">Search fallback source</text>
+  <path d="M200 190 L200 240" class="arrow" marker-end="url(#arrow)" />
+  <text x="300" y="190" class="text label">Search fallback / context</text>
+  <path d="M200 240 L200 240" class="arrow" />
+</svg>

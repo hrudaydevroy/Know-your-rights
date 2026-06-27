@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cyber & Digital Rights | Know Your Rights</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI",system-ui,sans-serif;
+}
+body{
+  background:#f9fafb;
+  color:#111827;
+  line-height:1.65;
+}
+.navbar{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 10%;
+  background:#ffffff;
+  border-bottom:1px solid #e5e7eb;
+  transition:box-shadow .3s ease;
+}
+.navbar.scrolled{
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+.logo{
+  font-size:20px;
+  font-weight:600;
+  color:#2563eb;
+}
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:28px;
+}
+.nav-links a{
+  text-decoration:none;
+  color:#111827;
+  font-size:15px;
+  font-weight:500;
+  position:relative;
+}
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0;
+  height:2px;
+  background:#2563eb;
+  transition:width .3s ease;
+}
+.nav-links a:hover::after{
+  width:100%;
+}
+.hero{
+  padding:80px 10% 60px;
+  background:radial-gradient(circle at top left,#eff6ff,transparent 60%),#ffffff;
+}
+.hero h1{
+  font-size:42px;
+  margin-bottom:14px;
+}
+.hero p{
+  max-width:780px;
+  font-size:17px;
+  color:#4b5563;
+}
+.content{
+  padding:60px 10%;
+}
+.box{
+  background:#ffffff;
+  border:1px solid #e5e7eb;
+  border-radius:18px;
+  padding:32px;
+  margin-bottom:32px;
+  box-shadow:0 15px 35px rgba(0,0,0,.05);
+  opacity:0;
+}
+.box h2{
+  font-size:22px;
+  margin-bottom:14px;
+}
+.box p{
+  font-size:15.5px;
+  color:#374151;
+}
+.list{
+  padding-left:18px;
+}
+.list li{
+  margin-bottom:10px;
+  font-size:15px;
+}
+.rights-image{
+  width:100%;
+  max-width:520px;
+  margin:22px auto;
+  display:block;
+  border-radius:16px;
+  box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+.example{
+  padding:18px;
+  background:#f8fafc;
+  border-left:4px solid #2563eb;
+  border-radius:12px;
+  margin-bottom:18px;
+}
+.example h4{
+  font-size:16px;
+  margin-bottom:8px;
+}
+.past-cases{
+  padding:70px 10%;
+  background:radial-gradient(circle at bottom right,#f0f9ff,transparent 60%),#ffffff;
+}
+.past-cases h2{
+  font-size:32px;
+  margin-bottom:40px;
+}
+.cases-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:28px;
+}
+.case-card{
+  background:#ffffff;
+  padding:28px;
+  border-radius:18px;
+  border:1px solid #e5e7eb;
+  box-shadow:0 20px 45px rgba(0,0,0,.07);
+  transition:transform .35s ease, box-shadow .35s ease;
+  opacity:0;
+}
+.case-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 30px 60px rgba(0,0,0,.12);
+}
+.case-card h3{
+  font-size:18px;
+  margin-bottom:10px;
+}
+.case-card p{
+  font-size:14.5px;
+  color:#4b5563;
+}
+@media(max-width:768px){
+  .navbar{padding:14px 6%;}
+  .hero h1{font-size:34px;}
+  .content,.past-cases{padding:50px 6%;}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="logo">🛡 Know Your Rights</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#past-cases">Past Cases</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h1>Cyber & Digital Rights</h1>
+  <p>
+    Cyber & Digital Rights protect individuals from online fraud, identity theft,
+    cyber harassment, and misuse of personal data.
+  </p>
+</section>
+
+<section class="content">
+
+  <div class="box">
+    <h2>What Are Cyber & Digital Rights?</h2>
+    <img src="https://drive.google.com/uc?export=view&id=IMAGE_ID_1" class="rights-image">
+    <p>
+      These rights ensure safe usage of the internet, digital payments, social media,
+      and online services while protecting privacy and freedom of expression.
+    </p>
+  </div>
+
+  <div class="box">
+    <h2>Important Legal Sections</h2>
+    <ul class="list">
+      <li><strong>Section 66</strong> – Computer-related offenses</li>
+      <li><strong>Section 66C</strong> – Identity theft</li>
+      <li><strong>Section 66D</strong> – Online fraud and cheating</li>
+      <li><strong>Section 43A</strong> – Failure to protect personal data</li>
+      <li><strong>Section 67</strong> – Obscene content online</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>Real-Time Cyber Crime Examples</h2>
+
+    <div class="example">
+      <h4>UPI / Online Payment Fraud</h4>
+      <img src="https://drive.google.com/uc?export=view&id=IMAGE_ID_2" class="rights-image">
+      <p>
+        Sharing OTP or clicking unknown links can result in financial loss and is
+        punishable under cyber law.
+      </p>
+    </div>
+
+    <div class="example">
+      <h4>Social Media Harassment</h4>
+      <img src="https://drive.google.com/uc?export=view&id=IMAGE_ID_3" class="rights-image">
+      <p>
+        Online threats, abuse, or stalking are punishable under cyber crime laws.
+      </p>
+    </div>
+
+    <div class="example">
+      <h4>Identity Theft</h4>
+      <img src="https://drive.google.com/uc?export=view&id=IMAGE_ID_4" class="rights-image">
+      <p>
+        Misuse of Aadhaar, PAN, or personal photos without consent is illegal.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="past-cases" id="past-cases">
+  <h2>Past Landmark Cyber Law Cases</h2>
+
+  <div class="cases-grid">
+    <div class="case-card">
+      <h3>Shreya Singhal v. Union of India (2015)</h3>
+      <p>Protected freedom of speech online.</p>
+    </div>
+    <div class="case-card">
+      <h3>State of Tamil Nadu v. Suhas Katti (2004)</h3>
+      <p>India’s first cyber crime conviction.</p>
+    </div>
+    <div class="case-card">
+      <h3>CBSE v. Aditya Bandopadhyay (2011)</h3>
+      <p>Right to access digital information.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+const reveal=document.querySelectorAll(".box,.case-card");
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.animate(
+        [{opacity:0,transform:"translateY(22px)"},{opacity:1,transform:"translateY(0)"}],
+        {duration:650,easing:"cubic-bezier(0.22,1,0.36,1)",fill:"forwards"}
+      );
+      observer.unobserve(e.target);
+    }
+  });
+},{threshold:0.15});
+reveal.forEach(el=>observer.observe(el));
+
+const navbar=document.querySelector(".navbar");
+window.addEventListener("scroll",()=>{
+  navbar.classList.toggle("scrolled",window.scrollY>10);
+});
+</script>
+
+</body>
+</html>
